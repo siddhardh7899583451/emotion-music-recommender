@@ -4,6 +4,8 @@
 
 Detect emotion from **face**, **voice**, and **text**, then **automatically receive personalized music recommendations**.
 
+The Python application includes face, audio, and text workflows. Its companion [Hugging Face Static Space](https://huggingface.co/spaces/SIDDHARDHKUNCHA/emotion-based-music-recommender) is a separate text-only demo: it uses a local lexicon and song catalogue, and does not run the face or audio models.
+
 **Repository:** https://github.com/siddhardh7899583451/emotion-music-recommender
 
 ---
